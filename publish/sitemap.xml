@@ -2504,6 +2504,18 @@
     </url>
   
     <url>
+      <loc>https://espacoandrezzabicalho.com.br/macacao-mira---jazz</loc>
+      <changefreq>weekly</changefreq>
+      <priority>0.9</priority>
+    </url>
+  
+    <url>
+      <loc>https://espacoandrezzabicalho.com.br/outonoinverno</loc>
+      <changefreq>weekly</changefreq>
+      <priority>0.8</priority>
+    </url>
+  
+    <url>
       <loc>https://espacoandrezzabicalho.com.br/vestidos</loc>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
@@ -2576,19 +2588,13 @@
     </url>
   
     <url>
-      <loc>https://espacoandrezzabicalho.com.br/outonoinverno</loc>
-      <changefreq>weekly</changefreq>
-      <priority>0.8</priority>
-    </url>
-  
-    <url>
-      <loc>https://espacoandrezzabicalho.com.br/pages/privacidade</loc>
+      <loc>https://espacoandrezzabicalho.com.br/pages/contato</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
   
     <url>
-      <loc>https://espacoandrezzabicalho.com.br/pages/contato</loc>
+      <loc>https://espacoandrezzabicalho.com.br/pages/privacidade</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
     </url>
